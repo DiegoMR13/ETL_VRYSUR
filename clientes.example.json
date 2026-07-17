@@ -1,0 +1,12 @@
+{
+    "CLIEN1": {
+        "nombre": "Cliente 1",
+        "ruta_historicos": "./directorios_demo/CLIEN1_historicos",
+        "bandeja_entrada": "./directorios_demo/CLIEN1_bandeja"
+    },
+    "CLIEN2": {
+        "nombre": "Cliente 2",
+        "ruta_historicos": "./directorios_demo/CLIEN2_historicos",
+        "bandeja_entrada": "./directorios_demo/CLIEN2_bandeja"
+    }
+}

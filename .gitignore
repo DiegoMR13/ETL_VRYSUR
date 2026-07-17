@@ -1,0 +1,16 @@
+# Entornos virtuales
+.venv/
+venv/
+env/
+
+# Caché de Python
+__pycache__/
+*.py[cod]
+
+# Variables de entorno y credenciales
+.env
+clientes.json
+
+# Carpetas de datos y logs
+data/
+logs/
